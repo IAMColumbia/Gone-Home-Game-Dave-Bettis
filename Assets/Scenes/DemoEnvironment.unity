@@ -63027,11 +63027,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 39278bd2764254e72a9fe96217e4395c, type: 3}
---- !u!1 &899885614 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 100000, guid: 956ac30281e784ac8bfbd55765786260, type: 3}
-  m_PrefabInstance: {fileID: 2142586103}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &900263558 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 427384, guid: 271b42eb6bd664960b8dff0a6433bb1d, type: 3}
@@ -66819,19 +66814,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TriggerVolume
   onPlayerEnter:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 899885614}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
+      m_Calls: []
 --- !u!65 &963867956
 BoxCollider:
   m_ObjectHideFlags: 0
