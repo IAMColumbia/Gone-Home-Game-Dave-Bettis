@@ -14,7 +14,7 @@ public class PlayerInteractor : MonoBehaviour
     {
         Transform camaraTransform = Camera.main.transform;
         RaycastHit raycastHitInfo;
-        bool didRaycastHit = Physics.Raycast(camaraTransform.position, camaraTransform.forward, out raycastHitInfo);
+        bool didRaycastHit = Physics.Raycast(camaraTransform.position, camaraTransform.forward, out raycastHitInfo, InteractDistance);
     
            
         Debug.DrawRay(Camera.main.transform.position, Camera.main.transform.forward * InteractDistance, Color.red);
