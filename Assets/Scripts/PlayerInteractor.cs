@@ -4,6 +4,11 @@ public class PlayerInteractor : MonoBehaviour
 {
     public float InteractDistance = 2;
     public InputActionReference interactAction;
+    public Interactable CurrentLookedAtInteractable => currentLookedAtInteractable;
+    /// <summary>
+    /// What the player is currently looking at, if anything...
+    /// </summary>
+    private Interactable currentLookedAtInteractable;
 
     private void Update()
     {
@@ -15,8 +20,18 @@ public class PlayerInteractor : MonoBehaviour
         Debug.DrawRay(Camera.main.transform.position, Camera.main.transform.forward * InteractDistance, Color.red);
         if (didRaycastHit)
         {
-            Debug.Log("Raycast hit...  + ObjectName?");
-            string hitObjectName = raycastHitInfo.collider.gameObject.name;
+            var hitObject = raycastHitInfo.collider.gameObject;
+            Debug.Log("raycast hit... " + hitObject.name);
+            var interactable = hitObject.GetComponent<Interactable>();
+
+            if (interactable != null)
+            {
+                currentLookedAtInteractable = interactable;
+            }
+            else
+            {
+                currentLookedAtInteractable = null;
+            }
         }
     }
     private void OnEnable()

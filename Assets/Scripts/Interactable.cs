@@ -6,7 +6,13 @@ using UnityEngine;
 
 public class Interactable : MonoBehaviour
 {
-    private void Interact()
+    /// <summary>
+    /// Text to display on the UI when the player looks at this object.
+    /// </summary>
+
+
+    public string DisplayText = "Interactive Object";
+    public virtual void Interact()
     {
         Debug.Log("You interacted with me!");
     }
