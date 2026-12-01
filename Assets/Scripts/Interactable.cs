@@ -13,10 +13,11 @@ public class Interactable : MonoBehaviour
 
 
     public string DisplayText = "Interactive Object";
+    public DoorAnimationController linkedDoor;
     public virtual void Interact()
     {
         Debug.Log("You interacted with me!");
-        DoorAnimationController door = GetComponentInParent<DoorAnimationController>();
+        DoorAnimationController door = linkedDoor != null ? linkedDoor : GetComponentInParent<DoorAnimationController>();
 
         if (door != null)
         {
