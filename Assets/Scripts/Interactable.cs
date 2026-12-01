@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 /// <summary>
 /// The player can interact with interactables by standing near them, 
@@ -15,6 +16,17 @@ public class Interactable : MonoBehaviour
     public virtual void Interact()
     {
         Debug.Log("You interacted with me!");
+        DoorAnimationController door = GetComponentInParent<DoorAnimationController>();
+
+        if (door != null)
+        {
+            door.ToggleDoor();
+        }
+        else
+        {
+            Debug.LogWarning("Door controller not found!");
+        }
     }
+
    
 }

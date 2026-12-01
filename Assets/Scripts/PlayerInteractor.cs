@@ -22,7 +22,7 @@ public class PlayerInteractor : MonoBehaviour
         {
             var hitObject = raycastHitInfo.collider.gameObject;
             Debug.Log("raycast hit... " + hitObject.name);
-            var interactable = hitObject.GetComponent<Interactable>();
+            var interactable = hitObject.GetComponentInParent<Interactable>();
 
             if (interactable != null)
             {
@@ -32,16 +32,29 @@ public class PlayerInteractor : MonoBehaviour
             {
                 currentLookedAtInteractable = null;
             }
+
+            if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
+            {
+                if (currentLookedAtInteractable != null)
+                {
+                    currentLookedAtInteractable.Interact();
+                }
+            }
         }
     }
     private void OnEnable()
     {
-        interactAction.action.performed += OnInteractPerformed;
+        interactAction.action.Enable();
+        // interactAction.action.performed += OnInteractPerformed;
     }
 
     private void OnInteractPerformed(InputAction.CallbackContext callbackContext)
     {
         // do interact logic 
         Debug.Log("Interact button pressed");
+        if (currentLookedAtInteractable != null)
+        {
+            currentLookedAtInteractable.Interact();
+        }
     }
 }
