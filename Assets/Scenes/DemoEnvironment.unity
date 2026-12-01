@@ -40122,8 +40122,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
-  linkedDoor: {fileID: 0}
+  DisplayText: Press E to Open/Close Door
+  linkedDoor: {fileID: 610198171}
 --- !u!114 &610198171
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75539,8 +75539,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
-  linkedDoor: {fileID: 0}
+  DisplayText: Press E to Open/Close Door
+  linkedDoor: {fileID: 1083489544}
 --- !u!114 &1083489544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102305,7 +102305,7 @@ GameObject:
   - component: {fileID: 1472438972}
   - component: {fileID: 1472438976}
   m_Layer: 0
-  m_Name: Item_BasementKey
+  m_Name: Item_Key
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -113318,11 +113318,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3489992092327518182, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: m_ControllerManager.Controllers.Array.data[0].Input.Gain
-      value: -20.5
+      value: -30.5
       objectReference: {fileID: 0}
     - target: {fileID: 3489992092327518182, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: m_ControllerManager.Controllers.Array.data[1].Input.Gain
-      value: -20.5
+      value: -30.5
       objectReference: {fileID: 0}
     - target: {fileID: 3894057295438123198, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: m_Name
@@ -113414,7 +113414,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8640697863589741690, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: speed
-      value: 10
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8763194287257433878, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: m_SizeDelta.x
