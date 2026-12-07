@@ -12,6 +12,10 @@ public class InventoryMenu : MonoBehaviour
 
     [SerializeField] private InputActionReference inventoryAction;
 
+    [SerializeField] private PlayerInventory playerInventory;
+
+    [SerializeField] private ItemSlot itemSlotPrefab;
+
     private CanvasGroup canvasGroup;
     private bool isOpen;
 
@@ -30,6 +34,15 @@ public class InventoryMenu : MonoBehaviour
     {
         inventoryAction.action.performed -= OnInventoryPerformed;
     }
+
+    private void RefreshInventorySlots()
+    {
+        foreach (ItemData itemData in playerInventory.Items)
+        {
+
+        }
+    }
+
 
     private void OnInventoryPerformed(InputAction.CallbackContext callbackContext)
     {
