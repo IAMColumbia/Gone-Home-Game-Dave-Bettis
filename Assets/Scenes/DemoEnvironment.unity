@@ -25449,6 +25449,7 @@ MonoBehaviour:
   inventoryAction: {fileID: -4213901762612356845, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   playerInventory: {fileID: 1589169377}
   itemSlotPrefab: {fileID: 8501640523335777512, guid: ba8af661fa356114d82e374ff547ada0, type: 3}
+  ItemListPanel: {fileID: 1769167137}
 --- !u!4 &341082151 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400002, guid: 43cae7f98873e473d96789cc6276b26f, type: 3}

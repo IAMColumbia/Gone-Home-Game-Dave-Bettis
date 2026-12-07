@@ -16,6 +16,8 @@ public class InventoryMenu : MonoBehaviour
 
     [SerializeField] private ItemSlot itemSlotPrefab;
 
+    [SerializeField] private Transform ItemListPanel; 
+
     private CanvasGroup canvasGroup;
     private bool isOpen;
 
@@ -37,9 +39,16 @@ public class InventoryMenu : MonoBehaviour
 
     private void RefreshInventorySlots()
     {
+        // destroy all the old inventory items buttons.
+        foreach (Transform child in ItemListPanel)
+        {
+            Destroy(child.gameObject);
+        }
+        // Generate new ones based on the current state of the inventory list.
         foreach (ItemData itemData in playerInventory.Items)
         {
-
+            ItemSlot itemSlot = Instantiate(itemSlotPrefab, ItemListPanel);
+            itemSlot.Setup(itemData);
         }
     }
 
@@ -57,7 +66,9 @@ public class InventoryMenu : MonoBehaviour
     /// </summary>
     private void Open()
     {
-       canvasGroup.alpha = 1;
+        RefreshInventorySlots();
+
+        canvasGroup.alpha = 1;
         canvasGroup.interactable = true;
         canvasGroup.blocksRaycasts = true;
         isOpen = true;

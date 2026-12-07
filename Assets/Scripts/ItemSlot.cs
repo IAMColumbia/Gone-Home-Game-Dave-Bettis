@@ -6,8 +6,10 @@ public class ItemSlot : MonoBehaviour
 {
     [SerializeField] TMP_Text label;
     [SerializeField] Button button;
-    [SerializeField] ItemData itemData;
-     void Start()
+     
+
+
+    public void Setup(ItemData itemData)
     {
         label.text = itemData.displayName;
     }
