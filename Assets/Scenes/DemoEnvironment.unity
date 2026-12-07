@@ -21453,7 +21453,7 @@ MonoBehaviour:
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
-  DescriptionText: description text
+  itemData: {fileID: 0}
 --- !u!4 &309180044 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400002, guid: a27242662722e417d9fe08ebbf85eb51, type: 3}
@@ -102439,7 +102439,7 @@ MonoBehaviour:
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
-  DescriptionText: description text
+  itemData: {fileID: 11400000, guid: 4d0e8b66751b13a4b9c0616011678993, type: 2}
 --- !u!1001 &1474123959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -107092,7 +107092,7 @@ MonoBehaviour:
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
-  DescriptionText: description text
+  itemData: {fileID: 0}
 --- !u!4 &1521567623 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 438122, guid: 39278bd2764254e72a9fe96217e4395c, type: 3}

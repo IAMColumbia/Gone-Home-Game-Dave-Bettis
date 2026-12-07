@@ -7,16 +7,18 @@ using UnityEngine;
 
 public class PickUpItem : Interactable
 {
-    /// <summary>
-    /// Text that is displayed in the inventory menu when you select this item.
-    /// </summary>
+    [SerializeField] private ItemData itemData;
 
-
-    public string DescriptionText = "description text";
-
-    protected override void DoInteract()
+     void Start()
     {
-        base.DoInteract();
+        DisplayText = "Pick up " + itemData.displayName;
+    }
+
+    protected override void DoInteract(PlayerInteractor playerInteractor)
+    {
+        base.DoInteract(playerInteractor);
+        PlayerInventory inventory = playerInteractor.GetComponent<PlayerInventory>();
+        inventory.Items.Add(this.itemData);
         Destroy(this.gameObject);
     }
 }

@@ -37,7 +37,7 @@ public class PlayerInteractor : MonoBehaviour
             {
                 if (currentLookedAtInteractable != null)
                 {
-                    currentLookedAtInteractable.Interact();
+                    currentLookedAtInteractable.Interact(this);
                 }
             }
         }
@@ -54,7 +54,7 @@ public class PlayerInteractor : MonoBehaviour
         Debug.Log("Interact button pressed");
         if (currentLookedAtInteractable != null)
         {
-            currentLookedAtInteractable.Interact();
+            currentLookedAtInteractable.Interact(this);
         }
     }
 }

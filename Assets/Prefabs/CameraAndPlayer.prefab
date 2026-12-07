@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7443955898712755066}
   - component: {fileID: 163403221591236603}
   - component: {fileID: 6103094849017607386}
+  - component: {fileID: 759347044099485488}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -172,6 +173,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1126146879657578420}
   m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &759347044099485488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1126146879657578420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab7d45f9f99feee4899c5537b1adaafc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInventory
+  items: []
 --- !u!1 &2698855228535250081
 GameObject:
   m_ObjectHideFlags: 0

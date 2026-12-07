@@ -21,7 +21,7 @@ public class Interactable : MonoBehaviour
     public bool hasBeenUsed;
 
     public DoorAnimationController linkedDoor;
-    public void Interact()
+    public void Interact(PlayerInteractor playerInteractor)
     {
         Debug.Log("You interacted with me!");
         DoorAnimationController door = linkedDoor != null ? linkedDoor : GetComponentInParent<DoorAnimationController>();
@@ -34,7 +34,7 @@ public class Interactable : MonoBehaviour
 
         Debug.Log($"Interacted with {name}");
         hasBeenUsed = true;
-        DoInteract();
+        DoInteract(playerInteractor);
 
         if (door != null)
         {
@@ -42,7 +42,7 @@ public class Interactable : MonoBehaviour
         }
        
     }
-    protected virtual void DoInteract()
+    protected virtual void DoInteract(PlayerInteractor playerInteractor)
         {
             
         }
