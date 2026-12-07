@@ -13,21 +13,40 @@ public class Interactable : MonoBehaviour
 
 
     public string DisplayText = "Interactive Object";
+
+    [SerializeField] private bool isReusable = true;
+
+    public bool CanInteractWith => isReusable || !hasBeenUsed;
+
+    public bool hasBeenUsed;
+
     public DoorAnimationController linkedDoor;
-    public virtual void Interact()
+    public void Interact()
     {
         Debug.Log("You interacted with me!");
         DoorAnimationController door = linkedDoor != null ? linkedDoor : GetComponentInParent<DoorAnimationController>();
+
+        if (hasBeenUsed && !isReusable)
+        {
+            
+            return;
+        }
+
+        Debug.Log($"Interacted with {name}");
+        hasBeenUsed = true;
+        DoInteract();
 
         if (door != null)
         {
             door.ToggleDoor();
         }
-        else
-        {
-            Debug.LogWarning("Door controller not found!");
-        }
+       
     }
+    protected virtual void DoInteract()
+        {
+            
+        }
+   
 
    
 }

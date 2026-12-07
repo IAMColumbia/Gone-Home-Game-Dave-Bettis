@@ -21336,7 +21336,7 @@ GameObject:
   - component: {fileID: 308711478}
   - component: {fileID: 308711477}
   - component: {fileID: 308711476}
-  - component: {fileID: 308711480}
+  - component: {fileID: 308711481}
   m_Layer: 0
   m_Name: Item_SecretLetter
   m_TagString: Untagged
@@ -21363,7 +21363,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
+  m_Size: {x: 1, y: 10, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &308711477
 MeshRenderer:
@@ -21437,7 +21437,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &308711480
+--- !u!114 &308711481
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -21446,11 +21446,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 308711475}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
+  m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Secret Letter
+  m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
+  DisplayText: Press E to PickUp Secret Letter
+  isReusable: 0
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
+  DescriptionText: description text
 --- !u!4 &309180044 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400002, guid: a27242662722e417d9fe08ebbf85eb51, type: 3}
@@ -25598,6 +25601,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
 --- !u!65 &349411840
 BoxCollider:
@@ -33984,6 +33989,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2133240182}
 --- !u!65 &497634439
 BoxCollider:
@@ -40123,6 +40130,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 610198171}
 --- !u!114 &610198171
 MonoBehaviour:
@@ -44652,6 +44661,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!1001 &685065368
 PrefabInstance:
@@ -66602,6 +66613,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
 --- !u!65 &949681707
 BoxCollider:
@@ -73297,6 +73310,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!65 &1042399151
 BoxCollider:
@@ -75540,6 +75555,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 1083489544}
 --- !u!114 &1083489544
 MonoBehaviour:
@@ -78161,6 +78178,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
 --- !u!65 &1125480966
 BoxCollider:
@@ -102303,7 +102322,7 @@ GameObject:
   - component: {fileID: 1472438974}
   - component: {fileID: 1472438973}
   - component: {fileID: 1472438972}
-  - component: {fileID: 1472438976}
+  - component: {fileID: 1472438977}
   m_Layer: 0
   m_Name: Item_Key
   m_TagString: Untagged
@@ -102404,7 +102423,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1472438976
+--- !u!114 &1472438977
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -102413,11 +102432,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 1472438971}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
+  m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Key
+  m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
+  DisplayText: Press E to PickUp Key
+  isReusable: 0
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
+  DescriptionText: description text
 --- !u!1001 &1474123959
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -104936,6 +104958,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
 --- !u!65 &1512519064
 BoxCollider:
@@ -106951,9 +106975,9 @@ GameObject:
   - component: {fileID: 1520245137}
   - component: {fileID: 1520245136}
   - component: {fileID: 1520245135}
-  - component: {fileID: 1520245139}
+  - component: {fileID: 1520245140}
   m_Layer: 0
-  m_Name: Item_OldPhoto
+  m_Name: Item_Photo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -107052,7 +107076,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1520245139
+--- !u!114 &1520245140
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -107061,11 +107085,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 1520245134}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
+  m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Old Photo
+  m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
+  DisplayText: Press E to PickUp Photo
+  isReusable: 0
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
+  DescriptionText: description text
 --- !u!4 &1521567623 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 438122, guid: 39278bd2764254e72a9fe96217e4395c, type: 3}
@@ -108069,6 +108096,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!65 &1538291718
 BoxCollider:
@@ -119785,6 +119814,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!65 &1663437763
 BoxCollider:
@@ -120690,6 +120721,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!1001 &1675174740
 PrefabInstance:
@@ -126539,6 +126572,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!1001 &1786094624
 PrefabInstance:
@@ -132213,6 +132248,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!65 &1859998932
 BoxCollider:
@@ -139111,6 +139148,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 2133240182}
 --- !u!65 &1938949149
 BoxCollider:
@@ -139729,6 +139768,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Press E to Open/Close Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!1001 &1954133742
 PrefabInstance:
@@ -146952,6 +146993,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!114 &2090073522
 MonoBehaviour:
@@ -149479,6 +149522,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   DisplayText: Open Door
+  isReusable: 1
+  hasBeenUsed: 0
   linkedDoor: {fileID: 0}
 --- !u!114 &2133240182
 MonoBehaviour:
