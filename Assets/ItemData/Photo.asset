@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad27c3f2683d86841912a035fc7b2372, type: 3}
   m_Name: Photo
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  displayName: 
-  description: 
+  displayName: Photo
+  description: A photograph left behind that reveals clues about what happened and
+    help uncover the truth.
   icon: {fileID: 0}

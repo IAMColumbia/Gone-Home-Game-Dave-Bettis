@@ -30,6 +30,7 @@ public class InventoryMenu : MonoBehaviour
     void OnEnable()
     {
         inventoryAction.action.performed += OnInventoryPerformed;
+        inventoryAction.action.Enable();
     }
 
     void OnDisable()

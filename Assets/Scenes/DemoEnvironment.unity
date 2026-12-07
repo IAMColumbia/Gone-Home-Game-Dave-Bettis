@@ -15704,7 +15704,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSlot
   label: {fileID: 865456521}
   button: {fileID: 227071999}
-  itemData: {fileID: 11400000, guid: 4d0e8b66751b13a4b9c0616011678993, type: 2}
 --- !u!4 &227218498 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 493604, guid: 2504b53e39a2545538e6b5f5573f2bf3, type: 3}
@@ -21590,7 +21589,7 @@ MonoBehaviour:
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
-  itemData: {fileID: 0}
+  itemData: {fileID: 11400000, guid: c6b377d8810c2c541a3237be26eeda0c, type: 2}
 --- !u!4 &309180044 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400002, guid: a27242662722e417d9fe08ebbf85eb51, type: 3}
@@ -107795,7 +107794,7 @@ MonoBehaviour:
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
-  itemData: {fileID: 0}
+  itemData: {fileID: 11400000, guid: 645aeee9616cffc488bca4cd65dffbbe, type: 2}
 --- !u!4 &1521567623 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 438122, guid: 39278bd2764254e72a9fe96217e4395c, type: 3}
