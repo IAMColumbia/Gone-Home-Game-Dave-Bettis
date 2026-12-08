@@ -14,7 +14,7 @@ public class InventoryMenu : MonoBehaviour
     [SerializeField] private Image SelectedItemImage;
 
     [Tooltip("The text that will be updated to show the selected item's info.")]
-    [SerializeField] private TMP_Text SelectedItemNameText;
+    [SerializeField] private TMP_Text SelectedItemDescriptionText;
 
     [Tooltip("The button player presses to toggle open / close the inventory menu.")]
 
@@ -62,10 +62,10 @@ public class InventoryMenu : MonoBehaviour
     }
 
 
-    private void ShowItemDetails()
+    private void ShowItemDetails(ItemData selectedItemData)
     {
-        SelectedItemImage.sprite = playerInventory.SelectedItemData.icon;
-        SelectedItemNameText.text = playerInventory.SelectedItemData.name;
+        SelectedItemImage.sprite = selectedItemData.icon;
+        SelectedItemDescriptionText.text = selectedItemData.description;
     }
 
 
