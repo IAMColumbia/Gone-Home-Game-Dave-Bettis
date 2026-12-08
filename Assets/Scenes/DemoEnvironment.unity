@@ -25445,6 +25445,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd6c3b1c262f18d4cad8aaa5522f87af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryMenu
+  SelectedItemImage: {fileID: 942722157}
+  SelectedItemNameText: {fileID: 1308519357}
   inventoryAction: {fileID: -4213901762612356845, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   playerInventory: {fileID: 1589169377}
   itemSlotPrefab: {fileID: 8501640523335777512, guid: ba8af661fa356114d82e374ff547ada0, type: 3}

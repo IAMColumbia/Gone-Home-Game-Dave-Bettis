@@ -1,5 +1,7 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 /// <summary>
 /// UI menu that displays a list of PickUpItems the player has collected.
@@ -8,6 +10,12 @@ using UnityEngine.InputSystem;
 /// </summary>
 public class InventoryMenu : MonoBehaviour
 {
+    [Tooltip("The image that will be updated to show the selected item.")]
+    [SerializeField] private Image SelectedItemImage;
+
+    [Tooltip("The text that will be updated to show the selected item's info.")]
+    [SerializeField] private TMP_Text SelectedItemNameText;
+
     [Tooltip("The button player presses to toggle open / close the inventory menu.")]
 
     [SerializeField] private InputActionReference inventoryAction;
@@ -51,6 +59,13 @@ public class InventoryMenu : MonoBehaviour
             ItemSlot itemSlot = Instantiate(itemSlotPrefab, ItemListPanel);
             itemSlot.Setup(itemData);
         }
+    }
+
+
+    private void ShowItemDetails()
+    {
+        SelectedItemImage.sprite = playerInventory.SelectedItemData.icon;
+        SelectedItemNameText.text = playerInventory.SelectedItemData.name;
     }
 
 
