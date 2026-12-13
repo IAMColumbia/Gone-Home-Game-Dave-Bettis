@@ -57,17 +57,35 @@ public class InventoryMenu : MonoBehaviour
         foreach (ItemData itemData in playerInventory.Items)
         {
             ItemSlot itemSlot = Instantiate(itemSlotPrefab, ItemListPanel);
-            itemSlot.Setup(itemData);
+            itemSlot.Setup(itemData, this);
         }
+
+        if (playerInventory.Items.Count > 0)
+        ShowItemDetails(playerInventory.Items[0]);
+        else
+        ShowEmptyMenu();
+
+
     }
 
-
-    private void ShowItemDetails(ItemData selectedItemData)
+    /// <summary>
+    /// When player clicks an in the inventory menu, populate these UI
+    /// fields with the item's data (image and description text).
+    /// </summary>
+    /// <param name="selectedItemData"></param>
+    public void ShowItemDetails(ItemData selectedItemData)
     {
+        SelectedItemImage.gameObject.SetActive(true);
         SelectedItemImage.sprite = selectedItemData.icon;
         SelectedItemDescriptionText.text = selectedItemData.description;
     }
 
+    private void ShowEmptyMenu()
+    {
+        SelectedItemImage.sprite = null;
+        SelectedItemImage.gameObject.SetActive(false);
+        SelectedItemDescriptionText.text = "Find an item and pick it up.";
+    }
 
     private void OnInventoryPerformed(InputAction.CallbackContext callbackContext)
     {

@@ -9,8 +9,9 @@ public class ItemSlot : MonoBehaviour
      
 
 
-    public void Setup(ItemData itemData)
+    public void Setup(ItemData itemData, InventoryMenu inventoryMenu)
     {
         label.text = itemData.displayName;
+        button.onClick.AddListener(() => inventoryMenu.ShowItemDetails(itemData));
     }
 }

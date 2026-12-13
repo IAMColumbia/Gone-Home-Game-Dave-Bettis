@@ -9,9 +9,11 @@ public class PickUpItem : Interactable
 {
     [SerializeField] private ItemData itemData;
 
-     void Start()
+     public void Setup()
     {
         DisplayText = "Pick up " + itemData.displayName;
+        
+
     }
 
     protected override void DoInteract(PlayerInteractor playerInteractor)
