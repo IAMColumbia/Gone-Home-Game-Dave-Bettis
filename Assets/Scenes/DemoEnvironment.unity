@@ -15704,6 +15704,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemSlot
   label: {fileID: 865456521}
   button: {fileID: 227071999}
+  selectedIndicatorPanel: {fileID: 0}
 --- !u!4 &227218498 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 493604, guid: 2504b53e39a2545538e6b5f5573f2bf3, type: 3}
@@ -114215,6 +114216,10 @@ PrefabInstance:
       propertyPath: interactableColor.r
       value: 0.2509804
       objectReference: {fileID: 0}
+    - target: {fileID: 5270952989212065636, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5735826344374354395, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -131670,7 +131675,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0.97735846, g: 0.064542405, b: 0.77200234, a: 0.392}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:

@@ -1,7 +1,9 @@
+using NUnit.Framework;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using System.Collections.Generic;
 
 /// <summary>
 /// UI menu that displays a list of PickUpItems the player has collected.
@@ -28,6 +30,7 @@ public class InventoryMenu : MonoBehaviour
 
     private CanvasGroup canvasGroup;
     private bool isOpen;
+    private List<ItemSlot> itemSlots = new List<ItemSlot>();
 
     void Start()
     {
@@ -48,9 +51,10 @@ public class InventoryMenu : MonoBehaviour
 
     private void RefreshInventorySlots()
     {
-        // destroy all the old inventory items buttons.
+        // destroy all the old inventory items slots.
         foreach (Transform child in ItemListPanel)
         {
+            itemSlots.Clear();
             Destroy(child.gameObject);
         }
         // Generate new ones based on the current state of the inventory list.
@@ -58,10 +62,14 @@ public class InventoryMenu : MonoBehaviour
         {
             ItemSlot itemSlot = Instantiate(itemSlotPrefab, ItemListPanel);
             itemSlot.Setup(itemData, this);
+            itemSlots.Add(itemSlot);
         }
 
         if (playerInventory.Items.Count > 0)
-        ShowItemDetails(playerInventory.Items[0]);
+        {
+         ShowItemDetails(playerInventory.Items[0]);
+            itemSlots[0].SelcetItem();
+        }
         else
         ShowEmptyMenu();
 
@@ -75,6 +83,8 @@ public class InventoryMenu : MonoBehaviour
     /// <param name="selectedItemData"></param>
     public void ShowItemDetails(ItemData selectedItemData)
     {
+        Debug.Log("Selected: " + selectedItemData.displayName);
+
         SelectedItemImage.gameObject.SetActive(true);
         SelectedItemImage.sprite = selectedItemData.icon;
         SelectedItemDescriptionText.text = selectedItemData.description;
@@ -85,6 +95,14 @@ public class InventoryMenu : MonoBehaviour
         SelectedItemImage.sprite = null;
         SelectedItemImage.gameObject.SetActive(false);
         SelectedItemDescriptionText.text = "Find an item and pick it up.";
+    }
+
+    public void DeselectAllItemSlots()
+    {
+        foreach (ItemSlot itemSlot in itemSlots)
+        {
+            itemSlot.DeselectItem();
+        }
     }
 
     private void OnInventoryPerformed(InputAction.CallbackContext callbackContext)
@@ -106,6 +124,8 @@ public class InventoryMenu : MonoBehaviour
         canvasGroup.interactable = true;
         canvasGroup.blocksRaycasts = true;
         isOpen = true;
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
     }
 
     /// <summary>
@@ -117,5 +137,7 @@ public class InventoryMenu : MonoBehaviour
         canvasGroup.interactable = false;
         canvasGroup.blocksRaycasts = false;
         isOpen = false;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 }
