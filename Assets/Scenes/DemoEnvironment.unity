@@ -76117,7 +76117,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
-  DisplayText: Interactive Object
+  DisplayText: Press E to pick up Rust Key
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}

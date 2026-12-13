@@ -15,4 +15,4 @@ MonoBehaviour:
   displayName: Forgotten Key
   description: An old, rusted key that appears to have been forgotten for years.
     It unlocks a hidden door and reveals a scret passage.
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 3c9fc50ea3e5aa540b85c3a1bd82aa7d, type: 3}
