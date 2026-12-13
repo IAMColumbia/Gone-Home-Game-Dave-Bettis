@@ -114298,7 +114298,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7373370014680517661, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1798964644}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
 --- !u!114 &1589169377 stripped
@@ -124868,7 +124871,6 @@ Transform:
   m_Children:
   - {fileID: 1099324746}
   - {fileID: 560073354}
-  - {fileID: 1798964644}
   - {fileID: 1596986436}
   - {fileID: 794591134}
   - {fileID: 833920597}
@@ -127508,7 +127510,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 166372, guid: 34300443486f64d6da09f6f748778306, type: 3}
   m_PrefabInstance: {fileID: 1893195279}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1783392668
+--- !u!114 &1783392673
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127517,13 +127519,17 @@ MonoBehaviour:
   m_GameObject: {fileID: 1783392663}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
+  m_Script: {fileID: 11500000, guid: 77adb06616a6e4c4c9f53b3874ffbdb3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Interactable
+  m_EditorClassIdentifier: Assembly-CSharp::LockedDoor
   DisplayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
+  isOpen: 0
+  key: {fileID: 0}
+  LockedDisplayText: Find the key to unlock it
+  consumesKey: 0
 --- !u!1001 &1786094624
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136381,7 +136387,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1729256753}
+    m_TransformParent: {fileID: 2086535243}
     m_Modifications:
     - target: {fileID: 121754, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -136421,31 +136427,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 31
+      value: 11.351151
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -10
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3
+      value: 12.341543
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.00000016292068
+      value: -0.6722504
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 1
+      value: 0.74032396
       objectReference: {fileID: 0}
     - target: {fileID: 466374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 2321758, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_LightmapIndex
@@ -136553,7 +136559,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 166372, guid: 34300443486f64d6da09f6f748778306, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1783392668}
+      addedObject: {fileID: 1783392673}
     - targetCorrespondingSourceObject: {fileID: 132572, guid: 34300443486f64d6da09f6f748778306, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1893195283}
@@ -147878,6 +147884,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 421674, guid: 031729a7ef10c4aa1b5e0060c2f63acd, type: 3}
   m_PrefabInstance: {fileID: 573164674}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2086535243 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7373370014680517661, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+  m_PrefabInstance: {fileID: 1589169376}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2088078375
 GameObject:
