@@ -21586,7 +21586,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
-  DisplayText: Press E to PickUp Secret Letter
+  displayText: Press E to PickUp Secret Letter
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -25871,7 +25871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
@@ -34259,7 +34259,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2133240182}
@@ -40478,7 +40478,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 610198171}
@@ -45009,7 +45009,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -52676,6 +52676,10 @@ PrefabInstance:
     - target: {fileID: 100002, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
+      propertyPath: m_Name
+      value: HallwayDoorRight
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -67175,7 +67179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
@@ -73872,7 +73876,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -76118,7 +76122,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
-  DisplayText: Press E to pick up Rust Key
+  displayText: Press E to pick up Rust Key
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -76243,7 +76247,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 1083489544}
@@ -78711,6 +78715,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: 4c66d33674b19490a84d460e3d492166, type: 3}
+      propertyPath: m_Name
+      value: ThirdFloorDoorRight
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 4c66d33674b19490a84d460e3d492166, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -78866,7 +78874,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
@@ -103266,7 +103274,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
-  DisplayText: Press E to PickUp Key
+  displayText: Press E to PickUp Key
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -104222,6 +104230,10 @@ PrefabInstance:
     - target: {fileID: 166372, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 166374, guid: 34300443486f64d6da09f6f748778306, type: 3}
+      propertyPath: m_Name
+      value: SecondFloorDoor
       objectReference: {fileID: 0}
     - target: {fileID: 166374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -105788,7 +105800,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2090073522}
@@ -107919,7 +107931,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c540d77c983f1974e90b6ad3981d2d05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickUpItem
-  DisplayText: Press E to PickUp Photo
+  displayText: Press E to PickUp Photo
   isReusable: 0
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -108926,7 +108938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -118175,6 +118187,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: 4c66d33674b19490a84d460e3d492166, type: 3}
+      propertyPath: m_Name
+      value: HallwayDoorLeft
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 4c66d33674b19490a84d460e3d492166, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
@@ -120662,7 +120678,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -121569,7 +121585,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -127522,7 +127538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77adb06616a6e4c4c9f53b3874ffbdb3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LockedDoor
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -127530,6 +127546,7 @@ MonoBehaviour:
   key: {fileID: 0}
   LockedDisplayText: Find the key to unlock it
   consumesKey: 0
+  isLocked: 1
 --- !u!1001 &1786094624
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128831,6 +128848,10 @@ PrefabInstance:
     - target: {fileID: 100002, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
+      propertyPath: m_Name
+      value: ThirdFloorDoorLeft
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: 5d1b756973d9b43979538efa15d96725, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -133416,7 +133437,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -136416,6 +136437,10 @@ PrefabInstance:
     - target: {fileID: 166372, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 166374, guid: 34300443486f64d6da09f6f748778306, type: 3}
+      propertyPath: m_Name
+      value: First Floor Door
       objectReference: {fileID: 0}
     - target: {fileID: 166374, guid: 34300443486f64d6da09f6f748778306, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -140316,7 +140341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 2133240182}
@@ -140936,7 +140961,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Press E to Open/Close Door
+  displayText: Press E to Open/Close Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -148166,7 +148191,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}
@@ -150695,7 +150720,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d180e0bc18b020847b9b71343c03167b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  DisplayText: Open Door
+  displayText: Open Door
   isReusable: 1
   hasBeenUsed: 0
   linkedDoor: {fileID: 0}

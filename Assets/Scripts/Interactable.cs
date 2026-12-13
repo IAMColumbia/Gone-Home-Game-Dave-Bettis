@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Serialization;
 /// <summary>
 /// The player can interact with interactables by standing near them, 
 /// looking at them, and then pressing the interact button.
@@ -7,14 +8,20 @@ using UnityEngine;
 
 public class Interactable : MonoBehaviour
 {
-    /// <summary>
-    /// Text to display on the UI when the player looks at this object.
-    /// </summary>
+    
 
-
-    public string DisplayText = "Interactive Object";
+    [Tooltip("Text to display on the UI when the player looks at this object.")]
+    [FormerlySerializedAs("DisplayText")]
+    [SerializeField] protected string displayText = "Interactive Object";
 
     [SerializeField] private bool isReusable = true;
+
+
+    /// <summary>
+    /// Text to display on the UI when the player looks at this object.
+    /// Subclasses can update this based on their state (like  a locked door).
+    /// </summary>
+    public virtual string DisplayText => displayText;
 
     public bool CanInteractWith => isReusable || !hasBeenUsed;
 

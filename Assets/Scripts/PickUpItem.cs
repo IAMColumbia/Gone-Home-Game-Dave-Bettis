@@ -11,7 +11,7 @@ public class PickUpItem : Interactable
 
      public void Setup()
     {
-        DisplayText = "Pick up " + itemData.displayName;
+        displayText = "Pick up " + itemData.displayName;
         
 
     }
