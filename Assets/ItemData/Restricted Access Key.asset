@@ -15,4 +15,4 @@ MonoBehaviour:
   displayName: Restricted Access Key
   description: A restricted access key belonging to my father. It unlocks this room
     on the second floor.
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 14651aab0e1ac154a96c57811cb4d1d2, type: 3}
