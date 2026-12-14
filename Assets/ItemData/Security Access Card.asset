@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ad27c3f2683d86841912a035fc7b2372, type: 3}
-  m_Name: Rust Key
+  m_Name: Security Access Card
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  displayName: Forgotten Key
-  description: An old, rusted key that appears to have been forgotten for years.
-    It unlocks a hidden door and reveals a scret passage.
-  icon: {fileID: 21300000, guid: 3c9fc50ea3e5aa540b85c3a1bd82aa7d, type: 3}
+  displayName: Security Access Card
+  description: 'A level 1 security card belonging to an employee who disappeared
+    during the lockdown. '
+  icon: {fileID: 0}
