@@ -10,10 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ad27c3f2683d86841912a035fc7b2372, type: 3}
-  m_Name: Key
+  m_Name: Restricted Access Key
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
-  displayName: Key
-  description: 'A key used to unlock a secured door and gain access to a hidden area.
-
-'
-  icon: {fileID: 21300000, guid: 3c9fc50ea3e5aa540b85c3a1bd82aa7d, type: 3}
+  displayName: Restricted Access Key
+  description: A restricted access key belonging to my father. It unlocks this room
+    on the second floor.
+  icon: {fileID: 0}

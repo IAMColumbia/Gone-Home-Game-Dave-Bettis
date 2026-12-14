@@ -15,4 +15,4 @@ MonoBehaviour:
   displayName: Security Access Card
   description: 'A level 1 security card belonging to an employee who disappeared
     during the lockdown. '
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 98872cef4a769a0489a3d3c5eea6aaa8, type: 3}
