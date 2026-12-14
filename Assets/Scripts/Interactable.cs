@@ -21,7 +21,10 @@ public class Interactable : MonoBehaviour
     /// Text to display on the UI when the player looks at this object.
     /// Subclasses can update this based on their state (like  a locked door).
     /// </summary>
-    public virtual string DisplayText => displayText;
+    public virtual string GetDisplayText(PlayerInteractor playerInteractor)
+    {
+        return displayText;
+    }
 
     public bool CanInteractWith => isReusable || !hasBeenUsed;
 
@@ -45,7 +48,15 @@ public class Interactable : MonoBehaviour
 
         if (door != null)
         {
+            if (this is LockedDoor lockedDoor && lockedDoor.isLocked)
+            {
+                return;
+            }
+
             door.ToggleDoor();
+
+
+
         }
        
     }

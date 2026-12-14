@@ -17,20 +17,25 @@ public class LockedDoor : Door
     [Tooltip("If true, interacting with the door will remove the corresponding key from the player's inventory.")]
     [SerializeField] private bool consumesKey = false;
 
-    //public override string DisplayText
-    //{
-    //    get
-    //    {
-    //        if (isLocked)
-    //            return LockedDisplayText;
-    //        else
-    //            return displayText;
 
-            
-    //    }
-    //}
 
-    public override string DisplayText => isLocked ? LockedDisplayText : displayText;
+    public override string GetDisplayText(PlayerInteractor playerInteractor)
+    {
+        if (isLocked)
+        {
+            var inventory = playerInteractor.PlayerInventory;
+            bool hasKey = inventory.Items.Contains(key);
+            if (hasKey)
+                return $"Use {key.displayName} to unlock door.";
+            else
+                return LockedDisplayText;
+        }
+        else
+        {
+
+            return displayText;
+        }
+    }
 
     public bool isLocked = true;
 
@@ -45,7 +50,18 @@ public class LockedDoor : Door
     {
         if (isLocked)
         {
+           var inventory = playerInteractor.GetComponent<PlayerInventory>();
+            bool hasKey = inventory.Items.Contains(key);
+            if (hasKey)
+            {
+                isLocked = false;
+                base.DoInteract(playerInteractor);
+                if (consumesKey)
+                    inventory.Items.Remove(key);
 
+
+
+            }
         }
         else
         {

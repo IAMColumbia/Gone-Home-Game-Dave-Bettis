@@ -9,6 +9,13 @@ public class PlayerInteractor : MonoBehaviour
     /// What the player is currently looking at, if anything...
     /// </summary>
     private Interactable currentLookedAtInteractable;
+    private PlayerInventory playerInventory;
+    public PlayerInventory PlayerInventory => playerInventory;
+
+    void Start()
+    {
+        playerInventory = GetComponent<PlayerInventory>();
+    }
 
     private void Update()
     {

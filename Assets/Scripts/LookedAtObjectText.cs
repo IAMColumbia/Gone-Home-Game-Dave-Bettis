@@ -19,7 +19,7 @@ public class LookedAtObjectText : MonoBehaviour
         // if the player is actually looking at something...
         if (interactable != null)
         {
-            textLabel.text = interactable.DisplayText;
+            textLabel.text = interactable.GetDisplayText(playerInteractor);
         }
         else
         {

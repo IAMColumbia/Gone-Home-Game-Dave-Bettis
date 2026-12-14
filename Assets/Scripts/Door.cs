@@ -12,7 +12,12 @@ public class Door : Interactable
     protected virtual void Start()
     {
         animator = GetComponentInParent<Animator>();
-        animator.SetBool(IsOpenAniParam, isOpen);
+
+        if (animator != null)
+        {
+            animator.SetBool(IsOpenAniParam, isOpen);
+
+        }
     }
 
     protected override void DoInteract(PlayerInteractor playerInteractor)
@@ -20,6 +25,11 @@ public class Door : Interactable
         base.DoInteract(playerInteractor);
         isOpen = !isOpen;
         Debug.Log("Special Door Stuff happens now.");
-        animator.SetBool(IsOpenAniParam, isOpen);
+
+        if (animator != null)
+        {
+         animator.SetBool(IsOpenAniParam, isOpen);
+        }
+
     }
 }
