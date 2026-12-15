@@ -16,4 +16,4 @@ MonoBehaviour:
   description: A maximum clearance security card granting access to the restricted
     area on the third floor. Behind the locked door may be the final evidence needed
     to uncover the truth about my family's disappearnce.
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 2e457b86e6710d441acd563fc100df45, type: 3}
