@@ -155893,7 +155893,7 @@ MonoBehaviour:
   linkedDoor: {fileID: 2017965046}
   isOpen: 0
   key: {fileID: 11400000, guid: 460f09ac4e067cb4ebffe81bf472b4e6, type: 2}
-  LockedDisplayText: 'Find the Rust Key to unlock it '
+  LockedDisplayText: 'Find the Forgotten Key to unlock it '
   consumesKey: 0
   accessDeniedSound: {fileID: 8300000, guid: fc7405e48ec41c740ad1ccab4f8767a8, type: 3}
   isLocked: 1
