@@ -16,4 +16,4 @@ MonoBehaviour:
   description: An flash drive containing classified information about my family's
     disappearance. Someone attempted to erase the evidence before the emergency lockdown.
     The remaining files suggest that their disappearance was not an accident.
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 80e54c8e0bdd62a4685e0c49be496efe, type: 3}
