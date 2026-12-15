@@ -16,7 +16,7 @@ public class LockedDoor : Door
 
     [Tooltip("If true, interacting with the door will remove the corresponding key from the player's inventory.")]
     [SerializeField] private bool consumesKey = false;
-
+    [SerializeField] private AudioClip accessDeniedSound;
 
 
     public override string GetDisplayText(PlayerInteractor playerInteractor)
@@ -52,6 +52,10 @@ public class LockedDoor : Door
         {
            var inventory = playerInteractor.GetComponent<PlayerInventory>();
             bool hasKey = inventory.Items.Contains(key);
+            if (!hasKey && accessDeniedSound != null)
+            {
+                AudioSource.PlayClipAtPoint(accessDeniedSound, playerInteractor.transform.position);
+            }
             if (hasKey)
             {
                 isLocked = false;

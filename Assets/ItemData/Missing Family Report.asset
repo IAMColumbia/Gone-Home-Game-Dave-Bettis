@@ -17,4 +17,4 @@ MonoBehaviour:
     inside the facility when the emergency lockdown occurred. Their disappearance
     was concealed, and all records of their whereabouts were erased. Their current
     status remains unknown. I need to find the final message they left behind.'
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: da5f5fc74bae3534badaf20af4fb77d6, type: 3}

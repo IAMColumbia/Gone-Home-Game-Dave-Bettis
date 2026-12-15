@@ -23,6 +23,9 @@ public class InventoryMenu : MonoBehaviour
     [SerializeField] private InputActionReference inventoryAction;
 
     [SerializeField] private PlayerInventory playerInventory;
+    [SerializeField] private GameObject endingPanel;
+    [SerializeField] private ItemData finalMessage;
+    private bool finalMessageRead = false;
 
     [SerializeField] private ItemSlot itemSlotPrefab;
 
@@ -88,6 +91,11 @@ public class InventoryMenu : MonoBehaviour
         SelectedItemImage.gameObject.SetActive(true);
         SelectedItemImage.sprite = selectedItemData.icon;
         SelectedItemDescriptionText.text = selectedItemData.description;
+        if (finalMessage != null && selectedItemData == finalMessage)
+        {
+            finalMessageRead = true;
+            
+        }
     }
 
     private void ShowEmptyMenu()
@@ -107,6 +115,10 @@ public class InventoryMenu : MonoBehaviour
 
     private void OnInventoryPerformed(InputAction.CallbackContext callbackContext)
     {
+        if (endingPanel != null && endingPanel.activeSelf)
+        {
+            return;
+        }
         if (isOpen)
             Close();
         else
@@ -139,5 +151,12 @@ public class InventoryMenu : MonoBehaviour
         isOpen = false;
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+        if (finalMessageRead && endingPanel != null)
+        {
+            endingPanel.SetActive(true);
+            Time.timeScale = 0f;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
     }
 }

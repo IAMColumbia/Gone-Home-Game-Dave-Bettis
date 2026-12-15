@@ -32,6 +32,12 @@ public class DoorAnimationController : MonoBehaviour
     public void ToggleDoor()
     {
         isOpen = !isOpen;
+
+        AudioSource doorAudio = GetComponent<AudioSource>();
+        if (doorAudio != null)
+        {
+            doorAudio.Play();
+        }
         Debug.Log("Door toggled: " + isOpen);
     }
 }

@@ -8,8 +8,8 @@ using UnityEngine;
 public class PickUpItem : Interactable
 {
     [SerializeField] private ItemData itemData;
-
-     public void Setup()
+    [SerializeField] private AudioClip pickupSound;
+    public void Setup()
     {
         displayText = "Pick up " + itemData.displayName;
         
@@ -21,6 +21,10 @@ public class PickUpItem : Interactable
         base.DoInteract(playerInteractor);
         PlayerInventory inventory = playerInteractor.GetComponent<PlayerInventory>();
         inventory.Items.Add(this.itemData);
+        if (pickupSound != null)
+        {
+            AudioSource.PlayClipAtPoint(pickupSound, playerInteractor.transform.position);
+        }
         Destroy(this.gameObject);
     }
 }
