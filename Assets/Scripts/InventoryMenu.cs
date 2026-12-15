@@ -29,7 +29,8 @@ public class InventoryMenu : MonoBehaviour
 
     [SerializeField] private ItemSlot itemSlotPrefab;
 
-    [SerializeField] private Transform ItemListPanel; 
+    [SerializeField] private Transform ItemListPanel;
+    [SerializeField] private Behaviour[] componentsToDisable;
 
     private CanvasGroup canvasGroup;
     private bool isOpen;
@@ -138,6 +139,10 @@ public class InventoryMenu : MonoBehaviour
         isOpen = true;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+        foreach (Behaviour component in componentsToDisable)
+        {
+            component.enabled = false;
+        }
     }
 
     /// <summary>
@@ -157,6 +162,11 @@ public class InventoryMenu : MonoBehaviour
             Time.timeScale = 0f;
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
+
+        }
+        foreach (Behaviour component in componentsToDisable)
+        {
+            component.enabled = true;
         }
     }
 }

@@ -26551,6 +26551,10 @@ MonoBehaviour:
   finalMessage: {fileID: 11400000, guid: 9a0d599871aa39a4dbc40c2859d70302, type: 2}
   itemSlotPrefab: {fileID: 8501640523335777512, guid: ba8af661fa356114d82e374ff547ada0, type: 3}
   ItemListPanel: {fileID: 1769167137}
+  componentsToDisable:
+  - {fileID: 1830655538}
+  - {fileID: 1830655540}
+  - {fileID: 1992917545}
 --- !u!4 &341082151 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 400002, guid: 43cae7f98873e473d96789cc6276b26f, type: 3}
@@ -135104,6 +135108,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 440360, guid: d8b78681a0006415a824f4e6273244dd, type: 3}
   m_PrefabInstance: {fileID: 1566830364}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1830655538 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 163403221591236603, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+  m_PrefabInstance: {fileID: 1589169376}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fee06b3511c68984abcb6bfc32f1e621, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractor
+--- !u!114 &1830655540 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8640697863589741690, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+  m_PrefabInstance: {fileID: 1589169376}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a556bc40e62ba18489f7ed08db68a3ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerController
 --- !u!4 &1831948152 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 438122, guid: 39278bd2764254e72a9fe96217e4395c, type: 3}
@@ -147587,6 +147613,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7aa8165393acd4c3ab5aaa3ad54bfb1a, type: 3}
+--- !u!114 &1992917545 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3489992092327518182, guid: 4426917428f0c044e98e68e29d9b92a0, type: 3}
+  m_PrefabInstance: {fileID: 1589169376}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89875cdc57c54474a8a74efd9b2a3b5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineInputAxisController
 --- !u!1001 &1993595256
 PrefabInstance:
   m_ObjectHideFlags: 0
